@@ -31,15 +31,23 @@
     <li>the next alarm set on the device, when there is one.</li>
   </ul>
 
+  <h2>What you can change</h2>
+  <p>A task can be opened straight from its row and changed there: its title, notes,
+  scheduled date, its recurrence rule (step, weekdays, end) and the completed flag.
+  An edit is saved on the device immediately and reaches Google Tasks as soon as
+  there is a network, so the editor works offline too.</p>
+
   <h2>Who it is for</h2>
   <p>A personal app for one user — its author. It is installed manually
   (sideloaded) and is not distributed through app stores.</p>
 
   <h2>How it uses Google data</h2>
-  <p>The app requests two read-only Google scopes:</p>
+  <p>The app requests two Google scopes: one read-only, one that also allows the
+  widget's own task editor to save an edit:</p>
   <ul>
-    <li><code>https://www.googleapis.com/auth/tasks.readonly</code> — to list the
-        user's unfinished Google Tasks with their due dates;</li>
+    <li><code>https://www.googleapis.com/auth/tasks</code> — to list the user's
+        Google Tasks and to save an edit made from the widget (title, notes, date,
+        recurrence, completed);</li>
     <li><code>https://www.googleapis.com/auth/calendar.calendarlist.readonly</code> —
         to read the colours of the user's calendars.</li>
   </ul>
@@ -54,7 +62,8 @@
   <h2>Privacy</h2>
   <div class="card">
     <p>No accounts, no ads, no analytics, no third-party SDKs. Calendar, contacts
-    and tasks are read on the device and stay on the device.</p>
+    and tasks are read on the device; the only thing that leaves it is a task edit
+    saved back to Google Tasks.</p>
     <p>Full details: <a href="privacy.html">Privacy Policy</a></p>
   </div>
 
@@ -62,7 +71,7 @@
   <p><a href="mailto:schedule-widget@trmw.ru">schedule-widget@trmw.ru</a></p>
 
   <footer>
-    Updated: 25 November 2026
+    Updated: 29 November 2026
   </footer>
 </main>
 </body>
