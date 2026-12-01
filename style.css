@@ -18,3 +18,8 @@ footer { margin-top: 48px; color: #7d828c; font-size: 14px; }
         text-decoration: none; white-space: nowrap; }
 .lang:hover { border-color: #3a404b; color: #e8eaee; }
 .logo { width: 56px; height: 56px; border-radius: 12px; flex: none; }
+.table-wrap { overflow-x: auto; margin: 16px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px;
+         border-top: 1px solid #23262d; }
+th { color: #9aa0ab; font-weight: 600; }
